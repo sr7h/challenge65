@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Final</title>
+</head>
+<body>
+
+<h2>Final Stage</h2>
+<p>مستوا ممتاز ياهااكر استمر في باقي التحديات  حتولي هاكر قوي</p>
+
+<button onclick="show()">Reveal Flag</button>
+<p id="flag"></p>
+
+<script>
+function show() {
+    const f = [
+        102,108,97,103,123,
+        121,111,117,95,
+        102,105,110,105,115,104,101,100,95,
+        116,104,101,95,
+        102,117,108,108,95,
+        99,104,97,105,110,
+        125
+    ];
+    document.getElementById("flag").innerText =
+        String.fromCharCode(...f);
+}
+</script>
+
+</body>
+</html>
